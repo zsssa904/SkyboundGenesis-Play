@@ -1,4 +1,4 @@
-# 苍穹纪元 Skybound Genesis · v1.3.0-C
+# 苍穹纪元 Skybound Genesis · v1.3.0
 
 [在线试玩](https://zsssa904.github.io/SkyboundGenesis-Play/) · [低画质地面入口](https://zsssa904.github.io/SkyboundGenesis-Play/?ground=1&quality=0)
 

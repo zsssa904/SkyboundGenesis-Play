@@ -1,7 +1,7 @@
 {
   "game": "Skybound Genesis",
-  "version": "v1.3.0-C",
-  "commit": "6ccc43bb78d75ade60f8535e46f41c739b47e370",
-  "publishedAt": "2026-12-22T02:29:41.336Z",
-  "build": "d601bbbe43bba21b0710d7a86e51b2ee8eb024bf5764adcabca09286b5d78ae7"
+  "version": "v1.3.0",
+  "commit": "fd2ec258575e2a63feb623ea4067583fe0383b43",
+  "publishedAt": "2026-12-26T07:02:19.677Z",
+  "build": "fbd2bbab77d3e2f57a172a75946b00d4c946cbae4f40907e8294413e51b5c4ab"
 }
